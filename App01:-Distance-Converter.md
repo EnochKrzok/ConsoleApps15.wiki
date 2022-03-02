@@ -68,19 +68,19 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560.039... | slightly more accurate |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 1.999... | slightly more accurate |
+| 03 | Miles to Meters | miles = 2.0 | 3218.69 | 3218.7 | used different converter |
+| 04 | Meters to Miles | meters = 3218.69 | 2.0 | 1.999... | used different converter |
+| 05 | Meters to Feet | meters = 2.0 | 6.56168 | 6.561... | slightly more accurate |
+| 06 | Feet to Meters | feet = 6.56168 | 2.0 | 2.000... | slightly more accurate |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat | works |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message & repeat | works |
+| 03 | Invalid unit choice | choice = metre | Error Message & & repeat | Error Message & & repeat | works but after you write the number |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
