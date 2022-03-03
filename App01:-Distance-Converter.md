@@ -44,18 +44,22 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
+
 ![Screen Shot](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App01/DiagramsAndTests/Test1.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
 ![Screen Shot](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App01/DiagramsAndTests/Test2.png)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
 ![Screen Shot](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App01/DiagramsAndTests/Test3.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+
 ![Screen Shot](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App01/DiagramsAndTests/Test4.png)
 
 ## Feature Testing
@@ -63,8 +67,6 @@ Screen shots showing that the outstanding features are working
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ![Unit Testing](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App01/DiagramsAndTests/UnitTest.png)
-
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -85,8 +87,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. There is only 6 unit of length to pick from
+2. No GUI
+3. A short hand way of writing out the units
+4. Added converters for things other than length
+5. Rounding errors
