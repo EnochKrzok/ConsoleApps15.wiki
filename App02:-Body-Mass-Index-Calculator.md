@@ -43,7 +43,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App02/TestsAndDiagrams/ClassDiagram2.png)
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -54,7 +56,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![BMI Calculator](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App02/TestsAndDiagrams/Test1.png)    
+![BMI Calculator](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App02/TestsAndDiagrams/Test2.png)  
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
@@ -67,6 +70,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
+![Unit testing](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App02/TestsAndDiagrams/UnitTest2.png)  
+
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -78,8 +83,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A GUI
+2. A way for children to calculate BMI accurately
+3. A way for BAME to calculate BMI accurately
+4. Inches to be written in feet and inches
+5. A way to go back to choosing between app01 and app02 
