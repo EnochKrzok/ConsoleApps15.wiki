@@ -44,8 +44,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a GUI
+2. Ask for number of students and make array that size
+3. Make it so that students can get more that one grade/mark (for more subjects)
+4. Make it so you know what course/year the student is in (so grade profiles are made accordingly)
+5. Add a function where you know which teacher taught which student and see which teacher is best (this would only work if we assumed all students where equally smart)
