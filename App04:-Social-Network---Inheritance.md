@@ -23,19 +23,29 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Use%20case%20diagram.png)
+
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/ClassDiagram.png)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test1.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test2.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test3.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test4.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test5.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test6.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test7.png)
+![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test8.png)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a database
+2. Add a website
+3. Add a login screen (Author doesn't need to be written every time)
+4. A way to view comments
+5. A way to view images
 
