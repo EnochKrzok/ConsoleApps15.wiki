@@ -31,12 +31,19 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test1.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test2.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test3.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test4.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test5.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test6.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test7.png)
+
 ![Class Diagram](https://github.com/EnochKrzok/ConsoleApps15/blob/master/ConsoleAppProject/App04/DiagramsAndTests/Test8.png)
 
 ### Black Box Testing
