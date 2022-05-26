@@ -16,13 +16,13 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
+1. The Space ship has to get as many points as possible (how long survive and attack) 
+2. Dodge and attack asteroids (asteroids are rock paper or scissors)
+2. How long they survive and when the destroy asteroids
 3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. One extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
+4. a black screen as it is a neon type game
+5. The game should contain collision detection between the player object and other objects such as the edge of the map.
+6. the ship can change form.
 7. If working in teams the game must contain one level for each team member (e.g. team of 3 needs three levels)
 
 #  Extra Features
@@ -54,8 +54,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a score board at the end of a round
+2. add a way to change controls
+3. make the background and sprites change colour depending on how long you survive (or score)
+4. add a cooldown on switching between forms
+5. add more forms of asteroids and spaceships
